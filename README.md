@@ -19,4 +19,5 @@ services:
     network_mode: host
     environment:
       - TZ=UTC # Set your timezone, e.g. Europe/Berlin or America/New_York
+      - BLUETOOTH_HCI_L2CAP_CONNECT_TIMEOUT_MS=30000
 ```
